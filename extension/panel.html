@@ -1,0 +1,7 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>UX Doctor</title>
+<style>body{background:#f3f6f8;color:#142e40;font:16px/1.5 system-ui;margin:32px auto;padding:0 24px;max-width:1050px}h1{margin:0;font-size:36px}button{background:#00695e;color:white;border:none;border-radius:7px;padding:10px 16px;font:bold 15px system-ui;cursor:pointer;margin:8px 8px 8px 0}button:disabled{opacity:.45}section,article{background:white;border:1px solid #d8e1e8;padding:18px;margin:12px 0;border-radius:12px}b,strong{color:#00695e}code{display:block;font-size:13px;overflow-wrap:anywhere}article button{float:right}h2{font-size:20px;margin:0 0 6px}p{margin:6px 0}summary{cursor:pointer}#status{color:#934422}label{display:block}input{width:18px;height:18px}</style>
+<h1>UX Doctor</h1><b>Sayfa denetimi &nbsp; / &nbsp; Manifest V3</b>
+<section><label><input type="checkbox" id="consent"> Bu sekme herkese açık, oturum kapalı ve kişisel veya sağlık verisi içermiyor. Yerel analize izin veriyorum.</label>
+<p>Sayfa değişirse yeniden onay verin. Ollama yalnızca sabit bulgu türlerini ve ölçüleri alır.</p>
+<button id="scan" disabled>Analiz et</button><button id="download" disabled>JSON indir</button><span id="status"></span></section>
+<main></main><script src="audit.js"></script><script src="model.js"></script><script src="panel.js"></script></html>
