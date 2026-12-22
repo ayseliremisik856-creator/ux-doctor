@@ -10,7 +10,7 @@ async function interpret(data){
   const body={model:'gemma3:1b',stream:false,options:{temperature:0,seed:42,num_predict:240},
     format:{type:'object',properties:Object.fromEntries(principles.map((p,i)=>['p'+i,{type:'string',enum:levels}])),required:principles.map((p,i)=>'p'+i)},
     prompt:'Assess Norman usability risks p0 visibility, p1 feedback, p2 constraints, p3 mapping, p4 consistency, p5 affordance. Judge each corresponding observation in Turkish. No evidence = none. Cosmetic = low, friction = medium, blocks some users = high, impossible = critical. Do not assume behavior. Return JSON. '+JSON.stringify(facts)}
-  const resp=await fetch('http://127.0.0.1:11434/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(90000)})
+  const resp=await fetch('http://127.0.0.1:17831/api/generate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(90000)})
   if(!resp.ok)throw Error('Ollama HTTP '+resp.status)
   const result=await resp.json(), raw=JSON.parse(result.response)
   const items=[]
@@ -22,3 +22,4 @@ async function interpret(data){
   }
   return {model:result.model,raw,items,...score(principles,items,'principle')}
 }
+
