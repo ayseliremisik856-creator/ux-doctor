@@ -1,0 +1,432 @@
+{
+  "candidates": [
+    {
+      "category": "Hedef",
+      "evidence": "210 × 18 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "principle": "Sağlarlık",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "evidence": "Bağlantı hedefi yalnızca #",
+      "fix": "Eylem için düğme, gezinme için geçerli hedef kullan.",
+      "principle": "Kısıtlar",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)"
+    }
+  ],
+  "counts": [
+    1,
+    20,
+    0,
+    117,
+    108,
+    9
+  ],
+  "findings": [
+    {
+      "category": "Hedef",
+      "evidence": "210 × 18 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "108 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>p:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "9 × 9 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "13 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "21 × 11 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "18 × 9 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "18 × 9 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "13 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "13 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "70.4 × 19.5 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "42.3 × 19.5 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "42.1 × 19.5 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "29 × 19.5 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.1 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.1 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.1 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>section:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "15 × 18 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "19 × 19 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "38.8 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "52.8 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "97.9 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "86.2 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "45.5 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "59.5 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "121.1 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "87.2 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "76.8 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "159.5 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "164.6 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "42.4 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "45 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "50 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "41.7 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "78.3 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "84.4 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "125.5 × 18 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>h6:nth-of-type(1)>span:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "106.9 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "181 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(3)>section:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "350 × 23 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>form:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>p:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    }
+  ],
+  "origin": "https://www.saglik.gov.tr",
+  "rules": [
+    "Dil",
+    "Görsel",
+    "Etiket",
+    "Hedef",
+    "Bağlantı",
+    "Düğme"
+  ],
+  "viewport": [
+    1280,
+    800
+  ],
+  "date": "2026-12-22T23:02:26.929Z",
+  "det": {
+    "scores": {
+      "Dil": 100,
+      "Görsel": 100,
+      "Etiket": 100,
+      "Hedef": 0,
+      "Bağlantı": 100,
+      "Düğme": 100
+    },
+    "total": 83
+  },
+  "verification": {
+    "checked": 0,
+    "missing": 0
+  },
+  "llm": {
+    "model": "gemma3:1b",
+    "raw": {
+      "p0": "none",
+      "p1": "none",
+      "p2": "none",
+      "p3": "none",
+      "p4": "none",
+      "p5": "none"
+    },
+    "items": [],
+    "scores": {
+      "Görünürlük": 100,
+      "Geri Bildirim": 100,
+      "Kısıtlar": 100,
+      "Eşleme": 100,
+      "Tutarlılık": 100,
+      "Sağlarlık": 100
+    },
+    "total": 100
+  },
+  "overall": 89
+}

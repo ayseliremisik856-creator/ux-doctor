@@ -1,0 +1,2259 @@
+{
+  "candidates": [
+    {
+      "category": "Hedef",
+      "evidence": "211.4 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "principle": "Sağlarlık",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "principle": "Eşleme",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "principle": "Görünürlük",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "evidence": "Özel düğme tabIndex < 0",
+      "fix": "Doğal button kullan veya klavye erişimini doğrula.",
+      "principle": "Kısıtlar",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)"
+    },
+    {
+      "evidence": "Aynı yazıya sahip iki bağlantının target değerleri farklı",
+      "fix": "Yeni sekme davranışını belirt ve eşdeğer bağlantıları tutarlı aç.",
+      "principle": "Tutarlılık",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)"
+    }
+  ],
+  "counts": [
+    1,
+    166,
+    8,
+    591,
+    470,
+    121
+  ],
+  "findings": [
+    {
+      "category": "Hedef",
+      "evidence": "211.4 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "64.5 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "46.4 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "57.2 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "42.5 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "98.6 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "55.2 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.8 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "66.5 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(8)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "85 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Etiket",
+      "evidence": "Etiket, başlık ve ARIA adı bulunamadı",
+      "fix": "Görünür bir label ekleyip for ile bağla.",
+      "rule": "WCAG 3.3.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>header:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(2)>input:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(9)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(10)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(11)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(12)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(13)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(14)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(15)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(16)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(17)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(18)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(19)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(20)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(21)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(22)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "744 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(23)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Bağlantı",
+      "evidence": "Bağlantı adı bulunamadı",
+      "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "159.6 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(2)>div:nth-of-type(1)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(9)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(10)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(11)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "100.9 × 22 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "161.9 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "194.3 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(4)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "30.8 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "89.3 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "73.5 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "87.8 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "75.2 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "39.7 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "138.5 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "79.2 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "70.4 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "93.6 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "149.2 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "93.6 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "161.6 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "34.1 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "87.1 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "61.9 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "31.9 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "76.1 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "81 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "104.6 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "73.5 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "42.9 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "110 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "78.8 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "66.2 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "41.4 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "78.8 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "66.2 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "69.8 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(16)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "74.7 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(16)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(16)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "30.2 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "99.3 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "85.8 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "182.3 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "178.9 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "167.5 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(16)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "205.2 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(18)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(20)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "480 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(12)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(13)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(15)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(16)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(17)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(18)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(14)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>a:nth-of-type(1)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "480 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "160.4 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(6)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(7)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(8)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(9)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "129.3 × 15 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>h3:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(10)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Düğme",
+      "evidence": "Düğme adı bulunamadı",
+      "fix": "Düğmeye eylemini anlatan bir ad ver.",
+      "rule": "WCAG 4.1.2 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(19)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(11)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+      "severity": "Yüksek"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "93.1 × 21 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(29)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Görsel",
+      "evidence": "alt ve ARIA adı yok",
+      "fix": "Anlam taşıyorsa görseli tarif et, dekoratifse alt=\"\" ekle.",
+      "rule": "WCAG 1.1.1 adayı",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>img:nth-of-type(1)",
+      "severity": "Orta"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "33.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "43.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "101.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "87.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "103.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "127.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "73.6 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "124.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>ul:nth-of-type(1)>li:nth-of-type(8)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "63.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "59.4 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "110.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "151.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "86.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "164.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "113.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "89.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "52.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "109.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "134.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "44 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "119 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "27.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "79.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "56 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "51.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "50.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "130.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "120.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "95 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "38.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "66.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "88.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "59.4 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "110.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "53.9 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "102.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "36.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "70.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "75.9 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "43.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(6)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "108.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(7)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "79 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(8)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "85.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(6)>ul:nth-of-type(1)>li:nth-of-type(9)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "37.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "69.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "60.6 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>ul:nth-of-type(1)>li:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "84 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "128.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(7)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "85.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "91.4 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>ul:nth-of-type(1)>li:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "151.1 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>ul:nth-of-type(1)>li:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "138.7 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>ul:nth-of-type(1)>li:nth-of-type(8)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "174.5 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(8)>ul:nth-of-type(1)>li:nth-of-type(9)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "100.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "100.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "140.3 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "115.4 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "101.8 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(5)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "44.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "44.2 × 16 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "126.9 × 21.9 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "119.8 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(1)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    },
+    {
+      "category": "Hedef",
+      "evidence": "191.3 × 14 px",
+      "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+      "rule": "WCAG 2.5.8 ön taraması",
+      "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>ul:nth-of-type(1)>li:nth-of-type(2)>a:nth-of-type(1)",
+      "severity": "Düşük"
+    }
+  ],
+  "origin": "https://www.dr.com.tr",
+  "rules": [
+    "Dil",
+    "Görsel",
+    "Etiket",
+    "Hedef",
+    "Bağlantı",
+    "Düğme"
+  ],
+  "viewport": [
+    1280,
+    800
+  ],
+  "date": "2026-12-22T23:02:53.017Z",
+  "det": {
+    "scores": {
+      "Dil": 100,
+      "Görsel": 0,
+      "Etiket": 75,
+      "Hedef": 0,
+      "Bağlantı": 0,
+      "Düğme": 0
+    },
+    "total": 29
+  },
+  "verification": {
+    "checked": 4,
+    "missing": 0
+  },
+  "llm": {
+    "model": "gemma3:1b",
+    "raw": {
+      "p0": "none",
+      "p1": "none",
+      "p2": "high",
+      "p3": "critical",
+      "p4": "low",
+      "p5": "medium"
+    },
+    "items": [
+      {
+        "evidence": "Özel düğme tabIndex < 0",
+        "fix": "Doğal button kullan veya klavye erişimini doğrula.",
+        "principle": "Kısıtlar",
+        "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(3)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)",
+        "rule": "Norman · Kısıtlar",
+        "severity": "Yüksek"
+      },
+      {
+        "category": "Bağlantı",
+        "evidence": "Bağlantı adı bulunamadı",
+        "fix": "Hedefi anlatan bir bağlantı adı ekle.",
+        "principle": "Eşleme",
+        "rule": "Norman · Eşleme",
+        "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+        "severity": "Kritik"
+      },
+      {
+        "evidence": "Aynı yazıya sahip iki bağlantının target değerleri farklı",
+        "fix": "Yeni sekme davranışını belirt ve eşdeğer bağlantıları tutarlı aç.",
+        "principle": "Tutarlılık",
+        "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(4)>footer:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(1)",
+        "rule": "Norman · Tutarlılık",
+        "severity": "Düşük"
+      },
+      {
+        "category": "Hedef",
+        "evidence": "211.4 × 14 px",
+        "fix": "Hedefi en az 24 × 24 CSS piksele büyüt veya aralık istisnasını doğrula.",
+        "principle": "Sağlarlık",
+        "rule": "Norman · Sağlarlık",
+        "selector": "html:nth-of-type(1)>body:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>a:nth-of-type(1)",
+        "severity": "Orta"
+      }
+    ],
+    "scores": {
+      "Görünürlük": 100,
+      "Geri Bildirim": 100,
+      "Kısıtlar": 75,
+      "Eşleme": 60,
+      "Tutarlılık": 95,
+      "Sağlarlık": 88
+    },
+    "total": 86
+  },
+  "overall": 49
+}
